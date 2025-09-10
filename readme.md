@@ -29,8 +29,7 @@ This was a school project aimed at mastering dynamic API data handling and DOM m
 🔗 Live Demo  
 https://moviecomparemhh.netlify.app
 
-💻 GitHub  
-https://github.com/Manuelhhinojosa/movieFight
+
 
 🚀 Deployed on Netlify
 
